@@ -637,7 +637,8 @@ body.locked {
   left: 50%;
   top: 50%;
 
-  width: min(100vw, 56.25svh);
+  /* always full width so the gloves reach the screen edges; extra height is plain wine colour */
+  width: 100%;
   aspect-ratio: 9 / 16;
   transform: translate(-50%, -50%);
   transform-origin: 50% 51.8%;
@@ -774,6 +775,13 @@ body.locked {
 
   :root {
     --stage-w: min(430px, 64svh);
+  }
+
+  /* envelope sits in the same phone-width column as the pages */
+  .envelope-intro {
+    left: calc(50% - 215px);
+    right: auto;
+    width: 430px;
   }
 
   .pager {

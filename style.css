@@ -569,6 +569,39 @@ body.locked {
 
 
 /* ==========================================
+   CREDIT
+========================================== */
+
+.credit {
+  padding: 6px 0 calc(30px + env(safe-area-inset-bottom));
+  text-align: center;
+  background: var(--wine-bg);
+}
+
+.credit a {
+  display: inline-block;
+  padding: 8px 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(245, 232, 219, 0.6);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.credit b {
+  font-weight: 600;
+  color: rgba(245, 232, 219, 0.9);
+}
+
+.credit a:hover {
+  color: var(--paper);
+}
+
+
+/* ==========================================
    PAGE NAVIGATION
 ========================================== */
 

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ka">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#2c0006">
+
+  <title>Keti's 27th Birthday</title>
+  <meta name="description" content="ქეთი ლომიძის დაბადების დღე — 19 დეკემბერი, 20:00, რესტორანი „ადრე“">
+
+  <meta property="og:title" content="ქეთი ლომიძის დაბადების დღე">
+  <meta property="og:description" content="19 დეკემბერი · 20:00 · რესტორანი „ადრე“">
+  <meta property="og:image" content="envelope.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:wght@400;600&family=Fraunces:opsz,wght@9..144,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="preload" href="envelope.webp" as="image">
+  <link rel="preload" href="card.jpg" as="image">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="locked">
+
+  <!-- ENVELOPE INTRO -->
+  <div class="envelope-intro" id="envelopeIntro">
+    <div class="env-photo" id="envPhoto">
+      <div class="open-note">შეეხეთ კონვერტს გასახსნელად</div>
+    </div>
+
+    <button class="seal-hotspot" id="openSeal" type="button" aria-label="გახსენით მოსაწვევი"></button>
+  </div>
+
+
+  <!-- MUSIC -->
+  <div class="music-control" id="musicControl">
+    <button type="button" id="musicBtn" aria-label="მუსიკის ჩართვა">♪</button>
+  </div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="./music.mp3" type="audio/mpeg">
+  </audio>
+
+
+  <!-- PAGE NAVIGATION -->
+  <nav class="pager" aria-label="გვერდები">
+    <a href="#invite" class="active" aria-label="მოსაწვევი"></a>
+    <a href="#details" aria-label="დეტალები"></a>
+    <a href="#rsvp" aria-label="RSVP"></a>
+  </nav>
+
+
+  <!-- INVITE -->
+  <section class="page" id="invite">
+    <div class="stage">
+      <div class="card-copy invite-copy">
+
+        <div class="reveal">
+          <h1 class="name"><span class="script">Keti’s</span> <span class="num">27<sup>th</sup></span></h1>
+          <div class="sub">Birthday</div>
+          <div class="date-line" aria-label="19 December 2026">
+            <span class="side">December</span>
+            <span class="day">19</span>
+            <span class="side">2026</span>
+          </div>
+        </div>
+
+        <div class="divider reveal" aria-hidden="true"><img src="icon-cake.png?v=2" alt=""></div>
+
+        <div class="letter reveal">
+          <p>ცხოვრება პატარა სიხარულებისა და დიდი მოგონებებისგან შედგება…და მინდა ეს დღე  სიყვარულით, ლამაზი მუსიკითა და ჩემთვის ძვირფასი ადამიანებით იყოს სავსე.</p>
+          <p>ამიტომ მინდა, რომ ამ საღამოს შენც იყო ჩემი სიხარულის ნაწილი.</p>
+          <p class="sign">გელოდები!</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>ჩამოსქროლეთ</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </section>
+
+
+  <!-- DETAILS -->
+  <section class="page" id="details">
+    <div class="stage">
+      <div class="card-copy details-copy">
+
+        <div class="reveal">
+          <h2 class="title">დეტალები</h2>
+        </div>
+
+        <div class="details reveal">
+
+          <div class="detail">
+            <div class="detail-text">
+              <strong>19 დეკემბერი, შაბათი</strong>
+              <p>საღამოს 20:00 საათზე</p>
+            </div>
+            <img class="detail-icon" src="icon-calendar.png" alt="" aria-hidden="true">
+          </div>
+
+          <div class="detail">
+            <div class="detail-text">
+              <strong>რესტორანი „ადრე“</strong>
+              <p>კოტე აფხაზის 27, თბილისი</p>
+              <a class="map" href="https://www.google.com/maps/search/?api=1&query=Restaurant+Adre+27+Kote+Abkhazi+Tbilisi" target="_blank" rel="noopener">
+                რუკაზე ნახვა
+              </a>
+            </div>
+            <img class="detail-icon" src="icon-location.png" alt="" aria-hidden="true">
+          </div>
+
+          <div class="detail">
+            <div class="detail-text">
+              <strong class="latin">Dress code</strong>
+              <p>Cocktail, სადღესასწაულო, ელეგანტური და თავისუფალი.</p>
+            </div>
+            <img class="detail-icon" src="icon-dress.png" alt="" aria-hidden="true">
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>ჩამოსქროლეთ</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </section>
+
+
+  <!-- RSVP -->
+  <section class="page" id="rsvp">
+    <div class="stage">
+      <form class="card-copy rsvp-copy" id="rsvpForm" novalidate>
+
+        <div class="reveal">
+          <h2 class="title">დაადასტურეთ<br>დასწრება</h2>
+          <p class="deadline">გთხოვთ, უპასუხოთ <b>17 დეკემბრამდე</b></p>
+        </div>
+
+        <div class="form reveal">
+
+          <div class="field">
+            <label for="name">სახელი და გვარი</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="answer-label">შემოგვიერთდებით?</div>
+
+          <div class="attendance">
+            <label class="choice">
+              <input type="radio" name="attendance" value="yes" required>
+              <span><i></i>სიამოვნებით მოვალ</span>
+            </label>
+
+            <label class="choice">
+              <input type="radio" name="attendance" value="no">
+              <span><i></i>სამწუხაროდ, ვერ მოვალ</span>
+            </label>
+          </div>
+
+          <button class="submit" type="submit">დადასტურება</button>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
